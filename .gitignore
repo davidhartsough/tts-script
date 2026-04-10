@@ -1,0 +1,13 @@
+.DS_Store
+voices.json
+*.mp3
+*.txt
+!requirements.txt
+!test-*.mp3
+!example.txt
+node_modules
+package.json
+package-lock.json
+pnpm-lock.yaml
+*.pdf
+*.ts
